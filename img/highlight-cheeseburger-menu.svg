@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#1e3127"/><stop offset="1" stop-color="#0f1a14"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="400" cy="420" r="230" fill="none" stroke="#e0a526" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="400" cy="420" r="170" fill="#e0a526" fill-opacity="0.12"/>
+  <text x="400" y="400" text-anchor="middle" font-family="Georgia,serif" font-size="78" fill="#f3ead8">Smashed</text>
+  <text x="400" y="490" text-anchor="middle" font-family="Georgia,serif" font-size="78" fill="#e0a526">Cheeseburger</text>
+  <text x="400" y="700" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" letter-spacing="8" fill="#9daa9f">PLATZHALTER &#183; FOTO HIER</text>
+</svg>

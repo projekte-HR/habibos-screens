@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habibos Screens — Übersicht</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="control">
+  <h1>Habibos Screens</h1>
+  <p class="sub">Jeder Screen hat seine eigene Datei: <b>screen-1.html</b>, <b>screen-2.html</b>, <b>screen-3.html</b>.
+  Auf dem Hosting erreichbar unter <b>/screen-1</b>, <b>/screen-2</b>, <b>/screen-3</b>. Der Takt kommt von der
+  Systemuhr — ein später eingeschalteter TV ist sofort synchron.</p>
+
+  <div class="links">
+    <a href="screen-1.html" target="_blank">Screen 1 öffnen</a>
+    <a href="screen-2.html" target="_blank">Screen 2 öffnen</a>
+    <a href="screen-3.html" target="_blank">Screen 3 öffnen</a>
+  </div>
+
+  <div class="previews" id="previews"></div>
+
+  <script>
+    // Vorschau: echte Screens in 1920x1080 gerendert und auf Kartenbreite skaliert
+    const box = document.getElementById("previews");
+    box.innerHTML = [1, 2, 3].map((n) => `
+      <div class="preview">
+        <h2>Screen ${n}</h2>
+        <div class="frame"><iframe src="screen-${n}.html" loading="eager"></iframe></div>
+      </div>`).join("");
+
+    const scale = () => document.querySelectorAll(".frame").forEach((f) => {
+      f.querySelector("iframe").style.transform = `scale(${f.clientWidth / 1920})`;
+    });
+    addEventListener("resize", scale);
+    requestAnimationFrame(scale);
+  </script>
+</body>
+</html>

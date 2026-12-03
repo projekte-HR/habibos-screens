@@ -1,0 +1,8 @@
+# Direktaufruf und Reload auf den TVs ohne 404
+/screen-1   /screen-1.html   200
+/screen-2   /screen-2.html   200
+/screen-3   /screen-3.html   200
+/1          /screen-1.html   200
+/2          /screen-2.html   200
+/3          /screen-3.html   200
+/screens    /index.html             200
